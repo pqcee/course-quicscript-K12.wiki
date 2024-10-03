@@ -6,7 +6,7 @@ QuICScript, 20-qubit emulator that runs within the browser that includes a build
 
 Lectures and assignments are managed and organized via GitHub Classroom.
 
-### What Lecturers need to do
+## What Lecturers need to do
 
 Note: All the starter code and course materials for this course can be found in this repository
 
@@ -33,14 +33,14 @@ GitHub has tested and verified registration, connection and the import of roster
 
 Note: Other LMSes that implement LTI 1.3 may also work with GitHub Classroom, but have not yet been verified.
 
-### What students see 
+# What students see 
 
 1. Student joins classroom or accepts an assignment for the first time, they need to connect their GitHub account with your roster.
    ![alt text](image-10.png)
 2. Github Classroom will clone our starter code, and they can get started in their own repository.
    ![alt text](image-11.png)
 
-References:
+# References:
 
 [Register a learning management system with GitHub Classroom](https://docs.github.com/en/education/manage-coursework-with-github-classroom/teach-with-github-classroom/register-a-learning-management-system-with-github-classroom#supported-lmses)
 
