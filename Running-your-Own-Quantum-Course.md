@@ -6,7 +6,7 @@ At the heart of the course is QuICScript, a 20-qubit emulator that runs directly
 
 All lectures and assignments are managed through GitHub Classroom.
 
-## What Lecturers Need To Do
+## What Teachers Need To Do
 
 Note: use this template repository for the starter code
 
