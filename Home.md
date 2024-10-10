@@ -1,4 +1,4 @@
-# Introduction
+# Running your Own Quantum Course
 
 The Introduction to Quantum Gates is an introductory university-level course designed for undergraduate students across various technical disciplines who are interested in exploring the fundamentals of quantum computing. This course provides a hands-on learning experience, making it accessible to students regardless of prior programming knowledge.
 
