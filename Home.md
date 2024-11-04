@@ -16,7 +16,9 @@ Note: use this template repository for the starter code
 4. Invite TAs and admins > Skip this for now
 5. Add Students to Roster (connect to LMS or manually) > Continue
 6. Create an assignment > Title: Build Circuits > Deadline: blank > Individual assignment > Continue
-7. Add a repository to give students starter code > `pqcee/course-quicscript-secondary` > Visibility: private > Copy default branch only > Don't use an online IDE > Continue ![](https://github.com/pqcee/Quantum-courses/blob/06dbef01de0b4dfe91163f047974e529329b077c/figures/github-classroom-starter-code.png)
+7. Add a repository to give students starter code > `pqcee/course-quicscript-secondary` > Visibility: private > Copy default branch only > Don't use an online IDE > Continue ![](
+![image](https://github.com/user-attachments/assets/dcb67873-30f4-4f32-8362-e762738caab7)
+)
 8. Set up autograding and feedback > Select Enable feedback pull requests > Create assignment
 9. Invite students using invite link eg. https://classroom.github.com/a/Ax-FVS2g
 
