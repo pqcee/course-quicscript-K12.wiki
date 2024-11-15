@@ -1,8 +1,8 @@
 # Running your Own Quantum Course
 
-The Introduction to Quantum Gates is an introductory secondary-level course designed for secondary/high school students across various technical disciplines who are interested in exploring the fundamentals of quantum computing. This course provides a hands-on learning experience, making it accessible to students regardless of prior programming knowledge.
+The Introduction to Quantum Gates is an introductory course designed for K-12 (7-16 years of age) students across CS, Physics, Chemistry, and Math educators who are interested in exploring the fundamentals of quantum computing. This course provides a hands-on learning experience, making it accessible to students regardless of prior programming knowledge.
 
-At the heart of the course is QuICScript, a 20-qubit emulator that runs directly in the browser and allows students to construct quantum circuits via an intuitive, drag-and-drop interface. No installation or backend setup is required, enabling easy integration into your curriculum. More details about QuICScript can be found [here](https://www.dropbox.com/scl/fi/j7cqx8ua3axf53ia6en50/QuICScript-Brochure-v7.1.pdf?rlkey=bgpm1u8j72n1samlgewqqnpvl&dl=0).
+At the heart of the course is QuICScript, a 20-qubit emulator that runs directly in the browser and allows students to construct quantum circuits via an intuitive, drag-and-drop interface. No installation or backend setup is required, enabling easy integration into your curriculum. More details about QuICScript can be found [here](https://www.dropbox.com/scl/fi/xc7nn57qx76be7ur96noh/QuICScript-Brochure.pdf?rlkey=e229zupj4ghhths4er0fv4bf2&st=4kaeut5t&dl=0).
 
 All lectures and assignments are managed through GitHub Classroom.
 
